@@ -10,7 +10,8 @@ ___
 # Objects
 
 ## `Communication.MessageResult`
-
+     .Results: (array/dict): Name of the topic the subscription is subscribed to  
+     :WaitForResult(index: any, timeoutSeconds: number) Waits the amount of seconds for the index to be added to the .Results table.
 ___    
 ## `Communication.TopicSubscription`
         .TopicName: Name of the topic the subscription is subscribed to.
